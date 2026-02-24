@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextLevel OnlineCBT UTME MOCK 3.0</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #0a7cff;
+    }
+    p {
+      text-align: center;
+      color: #555;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 20px;
+      background: #0a7cff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #055ec4;
+    }
+    .note {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #333;
+      background: #f0f7ff;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    .highlight {
+      background: #e6f0ff;
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>NextLevel OnlineCBT UTME MOCK 3.0</h1>
+    <p>Test your readiness. Build confidence. Score higher in UTME.</p>
+
+    <div class="highlight" style="background:#fff3cd;color:#856404;border:1px solid #ffeeba;">
+      ⏰ <strong>Urgency:</strong> Mock holds <strong>Saturday</strong>. Limited slots available.
+    </div>
+
+    
+
+    <form id="regForm" action="https://script.google.com/macros/s/AKfycbzWR612TV9-qd7F2SouQDZzBwBpp02sJ8I6W-8MaEpNLAqyFVYyKMoXII5sWXLFr8-j/exec" method="POST" enctype="multipart/form-data">
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your full name" required />
+
+      <label>Phone Number (WhatsApp)</label>
+      <input type="tel" placeholder="080xxxxxxxx" required />
+
+      <label>Email Address (optional)</label>
+      <input type="email" placeholder="example@email.com" />
+
+      <label>Choose Mock Type</label>
+      <select required>
+        <option value="">-- Select --</option>
+        <option>Standard Mock – ₦1,000</option>
+        <option>Premium Mock – ₦1,500</option>
+      </select>
+
+      <label>UTME Subjects</label>
+      <input type="text" placeholder="e.g. English, Maths, Economics, Government" required />
+
+      <label>Referral Code (if any)</label>
+      <input type="text" name="referral" placeholder="Optional" />
+
+      <label>Upload Payment Screenshot</label>
+      <input type="file" name="payment_proof" accept="image/*" required />
+
+      <button type="submit">Proceed to Payment</button>
+    </form>
+
+    <script>
+      document.getElementById('regForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const name = document.querySelector('input[placeholder="Enter your full name"]').value;
+        const phone = document.querySelector('input[type="tel"]').value;
+        const mockType = document.querySelector('select').value;
+        const referral = document.querySelector('input[name="referral"]').value;
+
+        const message = `Hello, I just registered for *NextLevel OnlineCBT UTME MOCK 3.0*.%0A%0AName: ${name}%0APhone: ${phone}%0AMock Type: ${mockType}%0AReferral Code: ${referral || 'None'}%0A%0AI have made payment. Please find my proof attached.`;
+
+        const whatsappNumber = '2348074468353';
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${message}`;
+
+        window.location.href = whatsappURL;
+      });
+    </script>
+
+    <div class="note">
+      <strong>Payment Instructions:</strong><br />
+      Bank: Palmpay<br />
+      Account Name: Ajagbe Usman Abiodun<br />
+      Account Number: 08074468353<br /><br />
+      <strong>Important:</strong> Use your <strong>Full Name</strong> as payment narration.
+    </div>
+  </div>
+</body>
+</html>
